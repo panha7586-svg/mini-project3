@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Phone",
+    "price": 78.0
+  },
+  {
+    "id": 2,
+    "name": "Case",
+    "price": 2.0
+  }
+]
